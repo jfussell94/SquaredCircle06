@@ -1,0 +1,28 @@
+# Nothing is uploaded unless it is listed here.
+# To add something later, add a line with ! in front, for example:  !/docs/
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+
+# Never upload these, even inside a folder that is allowed above
+*.iso
+*.bin
+*.elf
+*.exe
+*.dll
+*.pdb
+*.pac
+*.afs
+*.adx
+*.sfd
+*.pss
+*.ps2
+*.mp3
+*.wav
+*.ogg
+*.mp4
+*.bik
+*.bak*
+SLUS_*
+SLES_*
