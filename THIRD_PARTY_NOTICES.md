@@ -10,7 +10,7 @@ This list describes the development build of 30 December 2026. The source code i
 |---|---|---|---|
 | [PS2Recomp](https://github.com/ran-j/PS2Recomp) | ran-j and contributors | Base of the port: memory, threads, timers, emulated sound processor | [GPL-3.0](LICENSE) |
 | [PCSX2](https://github.com/PCSX2/pcsx2) | PCSX2 Dev Team. Parts based on mpeg2dec by Michel Lespinasse and Aaron Holtzman | Old film decoder. The project's own decoder does the work now, this one is still in the build | [GPL-3.0 or later](LICENSE), parts GPL-2.0 or later |
-| [hctp-recomp](https://github.com/BigDaddyJRich/hctp-recomp) | BigDaddyJRich and contributors | A shortcut for drawing characters, the design of the worker thread for drawing lists, and smaller fixes, all changed for this port | [GPL-3.0](LICENSE) |
+| [hctp-recomp](https://github.com/BigDaddyJRich/hctp-recomp) | [BigDaddyJRich](https://github.com/BigDaddyJRich) and contributors | A shortcut for drawing characters, the design of the worker thread for drawing lists, and smaller fixes, all changed for this port | [GPL-3.0](LICENSE) |
 | [Librempeg](https://github.com/librempeg/librempeg) | Konstantin Shishkov (2014), Paul B Mahol (2019) | Bink 2 decoder for entrance films of newer games, changed for this port | [GPL-3.0 or later](LICENSE) |
 | [FFmpeg](https://ffmpeg.org) | FFmpeg developers | Music and films from the player's own files | LGPL-2.1 or later, or GPL, depending on the build. Will be stated exactly with the first release |
 | [ww2ogg](https://github.com/hcs64/ww2ogg) | Adam Gashlin, Xiph.org Foundation | Tables for reading songs of Xbox 360 games | [BSD-3-Clause](licenses/ww2ogg.txt) |
