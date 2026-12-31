@@ -2,7 +2,7 @@
 
 The port stands on the work of others. Thank you to all of them.
 
-This list describes the development build of 30 December 2026. The source code is not in this repository yet, so none of the code below is either. Only the license texts are, in [licenses/](licenses). If a credit is wrong or missing, please open an issue.
+This list describes the development build of 31 December 2026. The source code is not in this repository yet, so none of the code below is either. Only the license texts are, in [licenses/](licenses). If a credit is wrong or missing, please open an issue.
 
 ## In the game program
 
