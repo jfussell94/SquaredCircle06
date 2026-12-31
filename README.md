@@ -41,9 +41,13 @@ A building guide follows together with the source code.
 
 ## Who makes this
 
-The project is led and tested by [jfussell94](https://github.com/jfussell94). Much of the code and of these texts is written by Claude, an AI model made by Anthropic.
+| Contributor | Part |
+|---|---|
+| [jfussell94](https://github.com/jfussell94) | Project lead, testing |
+| [BigDaddyJRich](https://github.com/BigDaddyJRich) | Code and ideas from his port [hctp-recomp](https://github.com/BigDaddyJRich/hctp-recomp): character drawing, the worker thread for drawing lists, smaller fixes |
+| Claude, an AI model made by Anthropic | Much of the code and of these texts |
 
-It would not exist without [PS2Recomp](https://github.com/ran-j/PS2Recomp), PCSX2, FFmpeg, hctp-recomp and many others. All of them are named in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+It would not exist without [PS2Recomp](https://github.com/ran-j/PS2Recomp), PCSX2, FFmpeg and many others. All of them are named in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## License
 
