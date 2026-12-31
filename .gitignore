@@ -1,9 +1,13 @@
 # Nothing is uploaded unless it is listed here.
-# To add something later, add a line with ! in front, for example:  !/docs/
+# To add something later, add a line with ! in front, for example:  !/source/
 /*
 !/.gitignore
 !/README.md
 !/LICENSE
+!/THIRD_PARTY_NOTICES.md
+!/CONTRIBUTING.md
+!/docs/
+!/licenses/
 
 # Never upload these, even inside a folder that is allowed above
 *.iso
@@ -26,3 +30,6 @@
 *.bak*
 SLUS_*
 SLES_*
+*token*
+*.key
+*.pem
