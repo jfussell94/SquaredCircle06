@@ -14,7 +14,7 @@ Unofficial native PC port of the 2005 PlayStation 2 wrestling game *SvR 2006* (U
 ## Where it stands
 
 - The game starts, and its menus, entrances and matches run on the developer's PC at 60 frames per second
-- About 14.4 % of the main program is rewritten by hand as normal C++. The rest still runs as code converted from the disc
+- About 22.8 % of the main program is rewritten by hand as normal C++. The rest still runs as code converted from the disc
 - The picture (Direct3D 11), window, controllers, sound output, sound effects, disc films and save files run on the project's own code
 - A launcher with settings, mods, wrestler and arena tools is in use on the developer's PC
 
